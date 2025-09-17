@@ -1,0 +1,5 @@
+Name:Tejaswi
+College:Aditya Degree College
+Course:Bachlor of Computer Applications
+Suc:2350250342
+Halltcno:233847401068
